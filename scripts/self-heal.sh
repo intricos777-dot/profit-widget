@@ -1,11 +1,9 @@
 #!/usr/bin/env bash
 set -uo pipefail
-LOG="logs/self-heal.log"
+LOG="/home/sin/.hermes/logs/bde-self-heal.log"
 mkdir -p "$(dirname "$LOG")"
-ts() { date "+%Y-%m-%d %H:%M:%S"; }
-echo "[$(ts)] self-heal start" >> "$LOG"
-for d in scripts configs tests docs security; do
-  [ -d "$d" ] || mkdir -p "$d" && echo "[$(ts)] ensured $d" >> "$LOG"
-done
-[ -f COPYRIGHT.txt ] || echo "Copyright (c) 2026 Intricos LLC. Private repo." > COPYRIGHT.txt
-echo "[$(ts)] self-heal end" >> "$LOG"
+echo "[$(date '+%Y-%m-%d %H:%M:%S')] self-heal $repo start" >> "$LOG"
+# Local repo integrity
+[ -f COPYRIGHT.txt ] || echo "MISSING COPYRIGHT" >> "$LOG"
+[ -f configs/bde-policy.json ] || echo "MISSING bde-policy" >> "$LOG"
+echo "[$(date '+%Y-%m-%d %H:%M:%S')] self-heal $repo end" >> "$LOG"
