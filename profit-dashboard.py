@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Crypto Profit Dashboard - Desktop Widget
 Shows RVN Kawpow (GPU), LTC Scrypt (CPU), DOGE Scrypt (CPU) miner stats,
 faucet earnings, trading bot portfolio, and net profit/loss.

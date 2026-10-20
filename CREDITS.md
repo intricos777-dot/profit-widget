@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Credits
 
 This repository was developed with significant assistance from the following AI systems, tools, and agents:
