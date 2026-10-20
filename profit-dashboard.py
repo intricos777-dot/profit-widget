@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 # Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+# Copyright (c) 2026 Living Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+# Licensed under Living Sin Proprietary License (LSPL-1.0)
+# See LICENSE file for details.
 """Crypto Profit Dashboard - Desktop Widget
 Shows RVN Kawpow (GPU), LTC Scrypt (CPU), DOGE Scrypt (CPU) miner stats,
 faucet earnings, trading bot portfolio, and net profit/loss.
