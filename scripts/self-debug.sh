@@ -4,7 +4,7 @@
 # Licensed under Living Sin Proprietary License (LSPL-1.0)
 # See LICENSE file for details.
 set -uo pipefail
-LOG="/home/livings/.hermes/logs/bde-self-debug.log"
+LOG="/home/sin/.hermes/logs/bde-self-debug.log"
 mkdir -p "$(dirname "$LOG")"
 echo "[$(date '+%Y-%m-%d %H:%M:%S')] self-debug $repo start" >> "$LOG"
 echo "[$(date '+%Y-%m-%d %H:%M:%S')] self-debug $repo end" >> "$LOG"
